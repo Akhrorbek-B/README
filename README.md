@@ -1,89 +1,41 @@
-# README
-O'ZIM HAQIMDA
-# Salom! 👋
+# Akhrorbek Bahodirov
 
-Men **Full Stack Developer** bo'lib, Telegram botlarni Python bilan ishlab chiqaman. Ijtimoiy loyihalar orqali jamiyatga hissa qo'shimni yoqtiraman.
+Information Security student at Tashkent State University of Economics (2024–2028). I work where security, data and software engineering meet, and I build tools for people in Uzbekistan.
 
----
+[LinkedIn](https://www.linkedin.com/in/akhrorbek-bahodirov-1b005b408) · [Telegram](https://t.me/Axrorbek_B) · [Email](mailto:axrorbekbahodirov5@gmail.com)
 
-## 🚀 Men Haqimda
+## Featured projects
 
-Men o'zbekistonda Telegram botlar yaratuvchi full stack dasturchi. Python va Aiogram framework bilan ishlashga ishtiyoqman. Har bir loyihani foydalanuvchilarga foydali qilish maqsadida yozaman.
+### [KriptoLab](https://github.com/Akhrorbek-B/Kriptolab)
+Interactive cryptography course in Uzbek: 30 lessons, cipher simulators and 32 CTF challenges. AES-128 and SHA-256 are verified against reference implementations.<br>
+`React` `Vite` `Tailwind CSS` `FastAPI`
 
----
+### [IBcorporation IAM Lab](https://github.com/Akhrorbek-B/IB-corporetion)
+Real-time classroom simulator for DAC, MAC, RBAC and ABAC access control. Students join by QR code and every decision appears on a live monitor, with a hash-chained audit log and 46 policy tests.<br>
+`Node.js` `Socket.IO`
 
-## 💻 Texnologiyalar
+### [Mentor AI](https://github.com/Akhrorbek-B/MAI) · Co-founder
+AI homework checking for teachers: students photograph their notebooks, the app grades the work and gives teachers analytics. Built with a small team and published on Google Play.<br>
+`Flutter` `FastAPI` `PostgreSQL`
 
-### Dasturlash Tillari
-- 🐍 **Python** (asosiy)
-- JavaScript / TypeScript
-- HTML / CSS
+### [Toshkent–Andijon Hamroh Bot](https://github.com/Akhrorbek-B/toshkent_andijon_bot)
+Telegram bot connecting drivers and passengers between Tashkent and Andijan, with ride posting, seat booking, auto-archiving and rate limiting.<br>
+`Python` `aiogram` `SQLite`
 
-### Framework va Kutubxonalar
-- **Aiogram** (Telegram Bot)
-- Node.js
-- Django
-- Express
+**Also building:** Tilbilgich, an AI language-learning app for children (Kotlin, private repository).
 
-### Asboblar va Platformalar
-- 🤖 Telegram Bot API
-- Git & GitHub
-- VS Code
-- Linux
+## Competitive programming
 
----
+**ICPC Uzbekistan 2026**, team TSUE_N1: reached the quarterfinal (86 of about 200 teams) and placed 30th.
 
-## 🎯 Loyihalar
+## Skills
 
-### 1. 📖 Kitob Sotish Boti
-**Eski yoki kerakmas kitoblarni sotish uchun Telegram bot**
-- **Tavsif:** Foydalanuvchilar o'z kitoblarini sotishi va boshqalarning kitoblarini xaridalashi mumkin
-- **Texnologiya:** Python, Aiogram, Database
-- **Holati:** 🔄 Ishga tushmoqda
+- **Languages:** C++, Python, SQL, JavaScript, Kotlin
+- **Backend:** FastAPI, Node.js, aiogram, PostgreSQL, SQLite
+- **Security:** Kali Linux, applied cryptography, access control models
 
-### 2. 🚖 Taksi Charachilar Boti
-**Toshkent viloyat taksi charachilar uchun ijtimoiy loyiha**
-- **Tavsif:** Taksi charachilar o'z orasida bog'lanish va aloqa qilishlari uchun platforma
-- **Texnologiya:** Python, Aiogram, Community features
-- **Holati:** 🔄 Ishga tushmoqda
+## Currently learning
 
----
+Offensive security and machine learning, with the goal of training my own models for education.
 
-## 📊 GitHub Faoliyati
-
-[![Akhrorbek-B GitHub stats](https://github-readme-stats.vercel.app/api?username=Akhrorbek-B&show_icons=true&theme=radical&locale=uz)](https://github.com/Akhrorbek-B)
-
----
-
-## 🌱 Hozir O'rganmoqda
-
-- 🤖 Telegram Bot xususiyatlarini chuqur o'rganish
-- 💾 Database dizayni va optimallashtirish
-- 🔐 Xavfsizlik va autentifikatsiya
-
----
-
-## 🎯 Maqsadlarim
-
-- [ ] Telegram botlarni rivojlantirish va yaxshilash
-- [ ] 2 ta loyihani to'liq qayta ishlash
-- [ ] Open source loyihalarga hissa qo'shish
-- [ ] Boshqa dasturchilar bilan hamkorlik qilish
-
----
-
-## 🤝 Men Bilan Bog'lanish
-
-📱 **Telegram:** [@Axrorbek_000](https://t.me/Axrorbek_000)
-
----
-
-## ⚡ Qiziqarli Faktlar
-
-- Python va botlarni juda yoqtiraman
-- Foydalanuvchi tajerubasi muammolarini hal qilishga ishtiyoqman
-- Ijtimoiy loyihalar qalbimga yaqin
-
----
-
-*Loyihalarimni ko'rib chiqish uchun tashakkur! Agar hamkorlik qilmoqchi bo'lsangiz, men bilan Telegram orqali bog'laning.* 🙌
+**Spoken languages:** Uzbek (native), Russian, English, Turkish (intermediate)
