@@ -18,11 +18,13 @@ Real-time classroom simulator for DAC, MAC, RBAC and ABAC access control. Studen
 AI homework checking for teachers: students photograph their notebooks, the app grades the work and gives teachers analytics. Built with a small team and published on Google Play.<br>
 `Flutter` `FastAPI` `PostgreSQL`
 
+### Tilbilgich
+AI language-learning app for children up to grade 5, with a parrot mascot. It comes with a website that helps teachers run lessons and a Telegram bot for iPhone users. Built with a team.<br>
+`Kotlin` `Android`
+
 ### [Toshkent–Andijon Hamroh Bot](https://github.com/Akhrorbek-B/toshkent_andijon_bot)
 Telegram bot connecting drivers and passengers between Tashkent and Andijan, with ride posting, seat booking, auto-archiving and rate limiting.<br>
 `Python` `aiogram` `SQLite`
-
-**Also building:** Tilbilgich, an AI language-learning app for children (Kotlin, private repository).
 
 ## Competitive programming
 
